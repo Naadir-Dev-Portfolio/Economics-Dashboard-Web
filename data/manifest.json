@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T00:33:11+00:00",
-  "duration_sec": 62.1,
+  "generated_at": "2026-12-23T14:18:27+00:00",
+  "duration_sec": 93.2,
   "sections": {
     "markets": {
       "title": "Equity Markets",
@@ -8,8 +8,8 @@
       "blurb": "Major global stock indices. The pulse of risk appetite.",
       "file": "data/markets.json",
       "series_count": 17,
-      "ok": 15,
-      "fail": 2,
+      "ok": 17,
+      "fail": 0,
       "stale": 0,
       "archived": 0
     },
@@ -30,8 +30,8 @@
       "blurb": "The price of money set by central banks.",
       "file": "data/rates.json",
       "series_count": 9,
-      "ok": 9,
-      "fail": 0,
+      "ok": 6,
+      "fail": 3,
       "stale": 0,
       "archived": 0
     },
@@ -41,8 +41,8 @@
       "blurb": "Year-over-year change in consumer prices.",
       "file": "data/inflation.json",
       "series_count": 12,
-      "ok": 12,
-      "fail": 0,
+      "ok": 7,
+      "fail": 5,
       "stale": 0,
       "archived": 0
     },
@@ -126,8 +126,8 @@
   },
   "schema_version": 2,
   "totals": {
-    "ok": 164,
-    "fail": 2,
+    "ok": 158,
+    "fail": 8,
     "stale": 1,
     "archived": 2
   }
