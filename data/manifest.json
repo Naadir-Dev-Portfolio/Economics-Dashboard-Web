@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:41:56+00:00",
-  "duration_sec": 75.9,
+  "generated_at": "2026-12-26T14:57:46+00:00",
+  "duration_sec": 77.7,
   "sections": {
     "markets": {
       "title": "Equity Markets",
@@ -85,8 +85,8 @@
       "blurb": "Exchange rates and the dollar's grip on global liquidity.",
       "file": "data/fx.json",
       "series_count": 16,
-      "ok": 14,
-      "fail": 2,
+      "ok": 16,
+      "fail": 0,
       "stale": 0,
       "archived": 0
     },
@@ -126,8 +126,8 @@
   },
   "schema_version": 2,
   "totals": {
-    "ok": 156,
-    "fail": 10,
+    "ok": 158,
+    "fail": 8,
     "stale": 1,
     "archived": 2
   }
