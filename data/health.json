@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:44:09+00:00",
+  "generated_at": "2026-12-27T22:44:08+00:00",
   "schema_version": 2,
   "totals": {
     "ok": 8,
@@ -26,16 +26,16 @@
       "missing": 0,
       "issues": [
         {
-          "id": "usd_chf",
+          "id": "usd_brl",
           "section": "fx",
-          "name": "USD/CHF",
+          "name": "USD/BRL",
           "reason": "fetch failed; previous data retained",
-          "period": "25 Dec 2026",
-          "last_success": "2026-12-27T13:56:37+00:00",
+          "period": "26 Dec 2026",
+          "last_success": "2026-12-27T15:25:35+00:00",
           "severity": "warning"
         }
       ],
-      "last_fetch": "2026-12-27T15:25:47+00:00",
+      "last_fetch": "2026-12-27T22:39:23+00:00",
       "latest_data": "2026-12-27",
       "notes": "Daily market observations; exchange holidays do not create new observations. 0 historical-only series excluded from current-data counts."
     },
@@ -55,7 +55,7 @@
       "archived": 2,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:47+00:00",
+      "last_fetch": "2026-12-27T22:39:23+00:00",
       "latest_data": "2026-12-24",
       "notes": "API with public CSV fallback. 2 historical-only series excluded from current-data counts."
     },
@@ -148,7 +148,7 @@
           "severity": "error"
         }
       ],
-      "last_fetch": "2026-12-27T15:25:18+00:00",
+      "last_fetch": "2026-12-27T22:38:46+00:00",
       "latest_data": "2026-12-15",
       "notes": "National consumer prices and daily central-bank policy rates. Policy-rate observations are published weekly, with a 14-day observation-age allowance; successful refreshes are still required within 36 hours. 0 historical-only series excluded from current-data counts."
     },
@@ -168,7 +168,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:24:55+00:00",
+      "last_fetch": "2026-12-27T22:38:26+00:00",
       "latest_data": "2026-12-27",
       "notes": "Official cash-rate target effective dates, expanded to the current day; BIS remains an automatic fallback. 0 historical-only series excluded from current-data counts."
     },
@@ -188,7 +188,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:44+00:00",
+      "last_fetch": "2026-12-27T22:39:20+00:00",
       "latest_data": "2026-11-01",
       "notes": "Official reporting periods, publication dates and next releases are retained. 0 historical-only series excluded from current-data counts."
     },
@@ -208,7 +208,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:20+00:00",
+      "last_fetch": "2026-12-27T22:38:48+00:00",
       "latest_data": "2026-10-01",
       "notes": "Structured monetary-statistics CSV. 0 historical-only series excluded from current-data counts."
     },
@@ -228,7 +228,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:22+00:00",
+      "last_fetch": "2026-12-27T22:38:49+00:00",
       "latest_data": "2026-10-01",
       "notes": "Seasonally adjusted euro-area M3. 0 historical-only series excluded from current-data counts."
     },
@@ -248,7 +248,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:25+00:00",
+      "last_fetch": "2026-12-27T22:38:52+00:00",
       "latest_data": "2026-10-01",
       "notes": "Monthly observations published with a reporting lag. 0 historical-only series excluded from current-data counts."
     },
@@ -268,7 +268,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:32+00:00",
+      "last_fetch": "2026-12-27T22:39:03+00:00",
       "latest_data": "2026-12-21",
       "notes": "Weekly road-fuel observations. 0 historical-only series excluded from current-data counts."
     },
@@ -288,7 +288,7 @@
       "archived": 0,
       "missing": 0,
       "issues": [],
-      "last_fetch": "2026-12-27T15:25:41+00:00",
+      "last_fetch": "2026-12-27T22:39:16+00:00",
       "latest_data": "2026-10-01",
       "notes": "Euro-area unemployment, seasonally adjusted. 0 historical-only series excluded from current-data counts."
     },
@@ -302,7 +302,7 @@
       "status": "warning",
       "delivered": 11,
       "expected": 14,
-      "last_fetch": "2026-12-27T19:39:29+00:00",
+      "last_fetch": "2026-12-27T22:39:27+00:00",
       "issues": [
         {
           "name": "us_nfp",
@@ -335,7 +335,7 @@
       "url": "",
       "icon": "",
       "type": "Hourly news fetch",
-      "last_fetch": "2026-12-27T19:39:25+00:00",
+      "last_fetch": "2026-12-27T22:39:24+00:00",
       "status": "warning",
       "delivered": 12,
       "expected": 14,
@@ -345,10 +345,10 @@
         "Guardian Biz": 0,
         "Guardian Econ": 0,
         "Yahoo Finance": 100,
-        "Reuters Biz": 28,
-        "Reuters World": 27,
+        "Reuters Biz": 25,
+        "Reuters World": 30,
         "AP Economy": 0,
-        "Bloomberg": 26,
+        "Bloomberg": 27,
         "Federal Reserve": 15,
         "Bank of England": 50,
         "ECB": 15,
@@ -358,89 +358,89 @@
       "feed_status": {
         "BBC Business": {
           "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "BBC World": {
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Guardian Biz": {
           "url": "https://www.theguardian.com/uk/business/rss",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "error",
           "last_success": "2026-11-23T08:56:39+00:00",
           "error": "HTTP request failed after retries"
         },
         "Guardian Econ": {
           "url": "https://www.theguardian.com/business/economics/rss",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "error",
           "last_success": "2026-11-23T08:56:39+00:00",
           "error": "HTTP request failed after retries"
         },
         "Yahoo Finance": {
           "url": "https://news.google.com/rss/search?q=when:24h+site:finance.yahoo.com+markets+economy&hl=en-US&gl=US&ceid=US:en",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Reuters Biz": {
           "url": "https://news.google.com/rss/search?q=when:24h+source:reuters.com+business&hl=en-US&gl=US&ceid=US:en",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Reuters World": {
           "url": "https://news.google.com/rss/search?q=when:24h+source:reuters.com+world&hl=en-US&gl=US&ceid=US:en",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "AP Economy": {
           "url": "https://news.google.com/rss/search?q=when:24h+source:apnews.com+economy&hl=en-US&gl=US&ceid=US:en",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Bloomberg": {
           "url": "https://news.google.com/rss/search?q=when:24h+source:bloomberg.com&hl=en-US&gl=US&ceid=US:en",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Federal Reserve": {
           "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "Bank of England": {
           "url": "https://www.bankofengland.co.uk/rss/news",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "ECB": {
           "url": "https://www.ecb.europa.eu/rss/press.xml",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "CNBC Markets": {
           "url": "https://www.cnbc.com/id/15839069/device/rss/rss.html",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         },
         "MarketWatch": {
           "url": "http://feeds.marketwatch.com/marketwatch/topstories/",
-          "checked_at": "2026-12-27T19:39:25+00:00",
+          "checked_at": "2026-12-27T22:39:24+00:00",
           "status": "ok",
-          "last_success": "2026-12-27T19:39:25+00:00"
+          "last_success": "2026-12-27T22:39:24+00:00"
         }
       },
       "issues": [
