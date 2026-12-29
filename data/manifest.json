@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:03:05+00:00",
-  "duration_sec": 95.3,
+  "generated_at": "2026-12-29T15:26:12+00:00",
+  "duration_sec": 85.1,
   "sections": {
     "markets": {
       "title": "Equity Markets",
@@ -52,8 +52,8 @@
       "blurb": "How much money is sloshing around the system.",
       "file": "data/money.json",
       "series_count": 10,
-      "ok": 10,
-      "fail": 0,
+      "ok": 8,
+      "fail": 2,
       "stale": 0,
       "archived": 1
     },
@@ -126,8 +126,8 @@
   },
   "schema_version": 2,
   "totals": {
-    "ok": 158,
-    "fail": 8,
+    "ok": 156,
+    "fail": 10,
     "stale": 2,
     "archived": 2
   }
