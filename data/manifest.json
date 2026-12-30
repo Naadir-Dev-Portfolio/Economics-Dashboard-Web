@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:56:02+00:00",
-  "duration_sec": 78.1,
+  "generated_at": "2026-12-30T01:23:15+00:00",
+  "duration_sec": 89.1,
   "sections": {
     "markets": {
       "title": "Equity Markets",
@@ -8,8 +8,8 @@
       "blurb": "Major global stock indices. The pulse of risk appetite.",
       "file": "data/markets.json",
       "series_count": 17,
-      "ok": 16,
-      "fail": 1,
+      "ok": 17,
+      "fail": 0,
       "stale": 0,
       "archived": 0
     },
@@ -32,7 +32,7 @@
       "series_count": 9,
       "ok": 6,
       "fail": 3,
-      "stale": 2,
+      "stale": 3,
       "archived": 0
     },
     "inflation": {
@@ -126,9 +126,9 @@
   },
   "schema_version": 2,
   "totals": {
-    "ok": 157,
-    "fail": 9,
-    "stale": 2,
+    "ok": 158,
+    "fail": 8,
+    "stale": 3,
     "archived": 2
   }
 }
